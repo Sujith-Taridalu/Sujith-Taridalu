@@ -1,10 +1,14 @@
 # Sujith Taridalu
 
-Aspiring cybersecurity professional building a portfolio across malware analysis, digital forensics, secure network protocols, enterprise risk remediation, and cyber policy/privacy governance.
+Aspiring cybersecurity professional building a portfolio across malware analysis, digital forensics, secure network protocols, enterprise risk remediation, cyber policy/privacy governance, and hands-on home lab operations.
 
-I focus on structured investigation, clear technical documentation, and translating security findings into practical recommendations. My work spans reverse engineering, forensic evidence analysis, protocol and cryptographic security review, risk/compliance remediation planning, and policy-driven security analysis.
+I focus on structured investigation, clear technical documentation, and translating security findings into practical recommendations. My work spans reverse engineering, forensic evidence analysis, protocol and cryptographic security review, risk/compliance remediation planning, policy-driven security analysis, and real lab-based security experimentation.
 
 ## Featured Projects
+
+### [HomeServer Cyber Lab](https://github.com/Sujith-Taridalu/homeserver-cyberlab)
+
+Personal cybersecurity home lab built on Proxmox VE with Kali, Metasploitable2, Windows 10, Ubuntu Server, and Windows Server 2022 to practice red team exercises, blue team monitoring, Active Directory administration, and long-term security experimentation.
 
 ### [Malware Analysis Pipeline](https://github.com/Sujith-Taridalu/malware-analysis-pipeline)
 
@@ -28,7 +32,7 @@ Governance-oriented repository covering IoT privacy and security, NIST control i
 
 ## Core Skills
 
-`Malware Analysis` `Reverse Engineering` `Digital Forensics` `Threat Documentation` `Wireshark` `ProcMon` `Ghidra` `x32dbg` `PKI & Certificates` `Cryptography Fundamentals` `Risk Assessment` `POA&M Development` `NIST 800-53` `Privacy & Governance`
+`Malware Analysis` `Reverse Engineering` `Digital Forensics` `Threat Documentation` `Wireshark` `ProcMon` `Ghidra` `x32dbg` `PKI & Certificates` `Cryptography Fundamentals` `Risk Assessment` `POA&M Development` `NIST 800-53` `Privacy & Governance` `Proxmox` `Active Directory` `Home Lab Security`
 
 ## Current Focus
 
@@ -36,4 +40,4 @@ I’m refining prior cybersecurity project work into recruiter-ready case studie
 
 ## Opportunities
 
-Open to roles in cybersecurity analysis, SOC, digital forensics, threat analysis, GRC, and security operations.
+Open to roles in cybersecurity analysis, SOC, digital forensics, threat analysis, GRC, security operations, and hands-on lab or infrastructure-oriented security work.
