@@ -8,6 +8,7 @@ Security engineer working on vulnerability research, application security and de
 
 | Project | What it shows |
 |---|---|
+| [openclaw-agent-memory-poisoning-research](https://github.com/Sujith-Taridalu/openclaw-agent-memory-poisoning-research) | AI agent security research: how poisoned instruction and memory files can change an agent's behaviour, with 5 defensive Bash tools |
 | [homeserver-cyberlab](https://github.com/Sujith-Taridalu/homeserver-cyberlab) | Proxmox home lab: 14 attack write-ups (RCE, SQLi, MITM, privilege escalation) and AD logs in Splunk with guarded response scripts |
 | [cross-siem-windows-detection-lab](https://github.com/Sujith-Taridalu/cross-siem-windows-detection-lab) | Encoded PowerShell (T1059.001) detected in both Wazuh and Microsoft Sentinel, tested against attack and benign runs |
 | [microsoft-xdr-entra-sentinel-soar-lab](https://github.com/Sujith-Taridalu/microsoft-xdr-entra-sentinel-soar-lab) | Two-tenant Entra ID + Sentinel lab via Azure Lighthouse, KQL identity detections, analyst-approved automation |
