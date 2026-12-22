@@ -2,7 +2,7 @@
 
 Security engineer working on vulnerability research, application security and detection engineering, and building toward red team work. M.Eng. Cybersecurity, Texas A&M · SC-200 · Security+ · eJPT
 
-🌐 **Portfolio:** [add link]  ·  💼 [LinkedIn](https://www.linkedin.com/in/sujithtaridalu/)
+🌐 **Portfolio:** [working on it]  ·  💼 [LinkedIn](https://www.linkedin.com/in/sujithtaridalu/)
 
 ## Featured labs
 
